@@ -5,56 +5,9 @@
         "openai",
         "opencode"
     ],
-    "disabled_providers": [
-        "github-copilot",
-        "ollama",
-        "openrouter",
-        "ollama-cloud",
-        "mimo",
-        "kilo"
-    ],
-    "providers": {
-        "openrouter": {
-            "models": {
-                "deepseek/deepseek-v4.1-flash": {
-                    "name": "Deepseek V4.1 Flash (FP8)",
-                    "settings": {
-                        "provider": {
-                            "quantizations": [
-                                "fp8"
-                            ],
-                            "sort": "price"
-                        }
-                    }
-                },
-                "z-ai/glm-5.3-flash": {
-                    "name": "GLM 5.3 Flash (FP8)",
-                    "settings": {
-                        "provider": {
-                            "quantizations": [
-                                "fp8"
-                            ],
-                            "sort": "price"
-                        }
-                    }
-                },
-                "qwen/qwen3.8-flash": {
-                    "name": "Qwen 3.8 Flash (FP8)",
-                    "settings": {
-                        "provider": {
-                            "quantizations": [
-                                "fp8"
-                            ],
-                            "sort": "price"
-                        }
-                    }
-                }
-            }
-        }
-    },
     "agents": {
         "plan": {
-            "model": "openai/gpt-6.1-sol#xhigh",
+            "model": "openai/gpt-6.2-sol#high",
             "mode": "primary",
             "color": "#22c55e"
         },
